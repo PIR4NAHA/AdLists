@@ -1,0 +1,5 @@
+auction.unityads.unity3d.com
+webview.unityads.unity3d.com
+config.unityads.unity3d.com
+adserver.unityads.unity3d.com
+unityads.unity3d.com

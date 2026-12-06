@@ -1,0 +1,8 @@
+metrika.yandex.ru
+adfox.yandex.ru
+adfstat.yandex.ru
+appmetrica.yandex.ru
+extmaps-api.yandex.net
+offerwall.yandex.net
+mc.yandex.ru
+advertising.yandex.ru

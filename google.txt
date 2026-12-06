@@ -1,0 +1,9 @@
+pagead2.googlesyndication.com
+adservice.google.com
+googleadservices.com
+pagead2.googleadservices.com
+afs.googlesyndication.com
+tpc.googlesyndication.com
+googletagservices.com
+googleads.g.doubleclick.net
+googleads4.g.doubleclick.net

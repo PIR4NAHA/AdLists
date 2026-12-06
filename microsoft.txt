@@ -1,0 +1,4 @@
+bat.bing.com
+bingads.microsoft.com
+ads.microsoft.com
+c.bing.com

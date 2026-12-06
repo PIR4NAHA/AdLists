@@ -1,0 +1,10 @@
+ad.doubleclick.net
+adclick.g.doubleclick.net
+cm.g.doubleclick.net
+stats.g.doubleclick.net
+static.doubleclick.net
+m.doubleclick.net
+mediavisor.doubleclick.net
+pubads.g.doubleclick.net
+securepubads.g.doubleclick.net
+pagead.l.doubleclick.net

@@ -1,0 +1,6 @@
+adnxs.com
+ib.adnxs.com
+secure.adnxs.com
+acdn.adnxs.com
+prebid.adnxs.com
+sin3-ib.adnxs.com
